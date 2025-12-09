@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@rabbit-company/password-entropy": "^2.1.0",
+    "@solana/web3.js": "^1.98.4",
+    "bs58": "^6.0.0",
+    "shannon-entropy": "^0.0.3",
+    "string-entropy": "^1.0.0"
+  }
+}

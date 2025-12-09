@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CA地址提取器</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔍 CA地址提取器</h1>
+      <div class="toggle-container">
+        <label class="toggle-switch">
+          <input type="checkbox" id="enableToggle" checked>
+          <span class="toggle-slider"></span>
+        </label>
+        <span class="toggle-label" id="toggleLabel">已启用</span>
+      </div>
+    </header>
+    
+    <div class="stats">
+      <div class="stat-item">
+        <span class="stat-label">EVM地址:</span>
+        <span class="stat-value" id="evmCount">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Solana地址:</span>
+        <span class="stat-value" id="solanaCount">0</span>
+      </div>
+    </div>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="evm">EVM地址</button>
+      <button class="tab-btn" data-tab="solana">Solana地址</button>
+    </div>
+
+    <div class="content">
+      <div id="evmTab" class="tab-content active">
+        <div id="evmList" class="address-list"></div>
+      </div>
+      <div id="solanaTab" class="tab-content">
+        <div id="solanaList" class="address-list"></div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <button id="copyAllBtn" class="copy-btn">复制全部</button>
+      <button id="exportBtn" class="export-btn">导出JSON</button>
+    </div>
+  </div>
+
+  <script src="libs/password-entropy-browser.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
+

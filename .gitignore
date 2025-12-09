@@ -1,0 +1,25 @@
+# Chrome扩展
+*.crx
+*.pem
+
+# 图标文件（如果添加了自定义图标）
+# icon*.png
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.temp
+
